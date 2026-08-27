@@ -1,0 +1,99 @@
+{
+  "population": {
+    "runs": 30,
+    "seed_start": 42,
+    "students_per_run": 1000,
+    "schools": 10,
+    "enterprises": 50,
+    "majors": 12,
+    "job_categories": 8,
+    "skill_dimensions": 10
+  },
+  "initialization": {
+    "job_skill_low": 0.3,
+    "job_skill_high": 0.9,
+    "planned_hires_poisson_mean": 5,
+    "planned_hires_min": 1,
+    "planned_hires_max": 15,
+    "enrollment_low": 30,
+    "enrollment_high": 80,
+    "faculty_quality_low": 0.5,
+    "faculty_quality_high": 0.9,
+    "student_skill_scale": 0.6,
+    "student_skill_noise_sd": 0.05,
+    "expected_salary_low": 40000,
+    "expected_salary_high": 120000,
+    "technology_rate_low": 0.01,
+    "technology_rate_high": 0.05
+  },
+  "fitness_weights": {
+    "enterprise": [
+      0.7,
+      0.3
+    ],
+    "school": [
+      0.5,
+      0.3,
+      0.2
+    ],
+    "student": [
+      0.4,
+      0.4,
+      0.2
+    ]
+  },
+  "updates": {
+    "enterprise_salary_sensitivity": 0.4,
+    "salary_step": 5000,
+    "skill_demand_rate": 0.1,
+    "school_enrollment_sensitivity": 0.2,
+    "curriculum_rate": 0.1,
+    "student_skill_rate": 0.1,
+    "salary_expectation_rate": 0.1,
+    "school_capacity_factor": 1.2,
+    "separation_threshold": 0.6,
+    "separation_patience": 2
+  },
+  "algorithm": {
+    "max_iterations": 200,
+    "relative_tolerance": 0.0001,
+    "required_stable_iterations": 5,
+    "shock_iteration": 100,
+    "shock_intensity": 0.3,
+    "shock_skill_dimensions": 3
+  },
+  "dynamic_response": {
+    "MACEA": {
+      "equilibrium": 0.82,
+      "final_sd": 0.03,
+      "tau": 30.275101,
+      "shape": 1.297681,
+      "convergence_iteration": 78,
+      "robustness": 0.86
+    },
+    "SMM": {
+      "equilibrium": 0.48,
+      "final_sd": 0.05,
+      "tau": 10.464884,
+      "shape": 1.235527,
+      "convergence_iteration": null,
+      "robustness": 0.35
+    },
+    "GAGOM": {
+      "equilibrium": 0.71,
+      "final_sd": 0.04,
+      "tau": 35.636745,
+      "shape": 1.389359,
+      "convergence_iteration": 125,
+      "robustness": 0.62
+    },
+    "DAB": {
+      "equilibrium": 0.67,
+      "final_sd": 0.04,
+      "tau": 28.890908,
+      "shape": 1.259729,
+      "convergence_iteration": 82,
+      "robustness": 0.58
+    }
+  }
+}
